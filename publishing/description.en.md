@@ -2,7 +2,7 @@
 
 ## At a glance
 
-- 🟢 **Version 0.3.2** · Targets CK3 **1.21.0.3**.
+- 🟢 **Version 0.3.2** · Targets CK3 **1.21.1**.
 - 🟢 **Standalone:** no other mod required.
 - 🟢 Fill vacancies, maintain court and knight rosters, or set vacancy policies in bulk.
 - 🟢 **Languages:** English, French, German, Japanese, Korean, Polish, Russian, Simplified Chinese and Spanish.
